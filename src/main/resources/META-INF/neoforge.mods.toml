@@ -1,11 +1,11 @@
 modLoader="javafml"
-loaderVersion="${loader_version_range}"
-license="${mod_license}"
+loaderVersion="[1,)"
+license="All Rights Reserved"
 
 [[mods]]
-modId="${mod_id}"
-version="${mod_version}"
-displayName="${mod_name}"
+modId="mahoudim"
+version="1.0.13"
+displayName="Mahou Tsukai: Arcana Dimensional"
 authors="Jhojan"
 description='''
 Addon para Mahou Tsukai: dimensiones alternas (mineria, islas cronales, fisura espacial, claro fae),
@@ -19,14 +19,14 @@ config="mahoudim.mixins.json"
 [[dependencies.mahoudim]]
     modId="neoforge"
     type="required"
-    versionRange="${neo_version_range}"
+    versionRange="[21.1.265,)"
     ordering="NONE"
     side="BOTH"
 
 [[dependencies.mahoudim]]
     modId="minecraft"
     type="required"
-    versionRange="${minecraft_version_range}"
+    versionRange="[1.21.1]"
     ordering="NONE"
     side="BOTH"
 
